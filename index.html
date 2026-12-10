@@ -1381,15 +1381,15 @@ html body .sl-blog .sl-blog-fechar:hover,html body .sl-blog .sl-blog-fechar:focu
 @media (max-width:767px){
   .sl-gal{--u:2.4vw;padding:23vw 0 12vw}
   .sl-gal-palavra{font-size:31vw;top:-1vw}
-  .sl-gal-linha{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px 5vw 14px;scroll-padding:0 5vw}
+  .sl-gal-linha{justify-content:flex-start;overflow:hidden;touch-action:pan-y;scrollbar-width:none;padding:6px 5vw 14px}
   .sl-gal-linha::-webkit-scrollbar{display:none}
   .sl-gal-l2{margin-top:0}
-  .sl-gal-item{scroll-snap-align:center;border-radius:14px}
+  .sl-gal-item{border-radius:14px}
   .sl-gal-item:hover img{transform:none}
 }
 html body .sl-rod-aba{fill:#f6f5f2}
 </style>
-<script id="sl-gal-js">(function(){function c(){if(innerWidth>767)return;document.querySelectorAll(".sl-gal-linha").forEach(function(l,i){l.scrollLeft=(l.scrollWidth-l.clientWidth)*(i?0.62:0.38)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",c);else c()})();</script>
+<script id="sl-gal-js">(function(){function c(){if(innerWidth>767)return;var L=document.querySelectorAll(".sl-gal-linha");if(L.length<2)return;var s=L[0].querySelector("img[src*=sala-jantar]").parentNode,p=L[1].querySelector("img[src*=painel-tv]").parentNode;L[0].scrollLeft=s.offsetLeft-L[0].offsetLeft+s.offsetWidth/2-L[0].clientWidth/2;L[1].scrollLeft=p.offsetLeft-L[1].offsetLeft-innerWidth*0.05}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",c);else c();addEventListener("load",c);var w=innerWidth;addEventListener("resize",function(){if(innerWidth!==w){w=innerWidth;c()}})})();</script>
 <footer class="sl-rod" aria-label="Rodapé" id="rodape">
   <svg class="sl-rod-aba" viewBox="0 0 220 46" preserveAspectRatio="none" aria-hidden="true"><path d="M-2 -2H0C52 0 64 4 80 22C94 38 100 44 110 44C120 44 126 38 140 22C156 4 168 0 220 0H222V-2Z"></path><path d="M0 0C52 0 64 4 80 22C94 38 100 44 110 44C120 44 126 38 140 22C156 4 168 0 220 0Z"></path></svg>
   <a class="sl-db-rolar sl-rod-rolar" href="#rodape" aria-label="Ir para o rodapé"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>

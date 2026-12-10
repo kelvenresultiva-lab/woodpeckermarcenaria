@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 381 92" width="381" height="92" role="img" aria-label="MDF Guedes"><title>MDF Guedes</title>
+  <g font-family="Montserrat, 'Segoe UI', Arial, Helvetica, sans-serif" font-weight="800">
+    <rect x="2" y="14" width="64" height="64" rx="10" fill="none" stroke="#f5c000" stroke-width="3"/>
+    <path d="M14 66 L54 26" stroke="#f5c000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 26 H54 V66" fill="none" stroke="#f5f5f5" stroke-width="3" stroke-linejoin="round" opacity=".55"/>
+    <text x="84" y="60" font-size="44" fill="#f5f5f5" letter-spacing="1">MDF</text>
+    <text x="190" y="60" font-size="44" fill="#ffd43b" letter-spacing="1">GUEDES</text>
+    <text x="86" y="84" font-size="13" font-weight="600" fill="#f5f5f5" letter-spacing="4.6" opacity=".8">CORTE &amp; FILETAMENTO</text>
+  </g>
+</svg>

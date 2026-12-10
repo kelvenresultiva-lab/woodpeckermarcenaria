@@ -838,9 +838,9 @@ body{padding-top:84px!important}
 </section>
 <style id="sl-sobre-css">
 .sl-sobre{position:relative;overflow:hidden;isolation:isolate;background:#faf6ee;padding:100px 22px;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#1f1f1f}
-.sl-sobre-fundo{position:absolute;inset:-40px;z-index:-2;background:url("img/ig/painel-tv-led.jpg") 50% 50%/cover no-repeat;filter:blur(8px) sepia(.25) saturate(.9);opacity:.45}
-.sl-sobre-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,246,238,.94) 0%,rgba(250,246,238,.78) 55%,rgba(250,246,238,.6) 100%)}
-.sl-sobre-marca{position:absolute;left:24%;bottom:-.16em;z-index:1;margin:0;font-weight:800;font-size:clamp(90px,15vw,230px);line-height:1;letter-spacing:-.04em;color:rgba(184,134,11,.09);white-space:nowrap;pointer-events:none;user-select:none}
+.sl-sobre-fundo{position:absolute;inset:-40px;z-index:-2;background:url("img/ig/painel-tv-led.jpg") 50% 50%/cover no-repeat;filter:blur(2px) saturate(.85);opacity:1}
+.sl-sobre-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,246,238,.9) 0%,rgba(250,246,238,.8) 40%,rgba(250,246,238,.62) 100%)}
+.sl-sobre-marca{position:absolute;left:auto;right:-.02em;bottom:-.16em;z-index:3;margin:0;font-weight:800;font-size:clamp(90px,15vw,230px);line-height:1;letter-spacing:-.04em;color:rgba(255,255,255,.38);-webkit-text-stroke:1px rgba(184,134,11,.22);white-space:nowrap;pointer-events:none;user-select:none}
 .sl-sobre-in{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:60px;align-items:center}
 .sl-sobre-txt{position:relative;z-index:2}
 .sl-sobre-selo{display:inline-flex;align-items:center;gap:9px;margin:0 0 22px;padding:8px 16px;border:1px solid rgba(0,0,0,.09);background:#fff;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2b2b2b}
@@ -866,7 +866,7 @@ html body .sl-sobre .sl-sobre-btn:hover span{transform:rotate(45deg)}
   .sl-sobre-lista li{font-size:13px}
   .sl-sobre-desc{margin:24px auto 0}
   .sl-sobre-foto img{aspect-ratio:1.1;border-radius:18px}
-  .sl-sobre-marca{left:50%;transform:translateX(-50%);font-size:22vw;bottom:-.12em}
+  .sl-sobre-marca{left:50%;right:auto;transform:translateX(-50%);font-size:22vw;bottom:-.12em}
 }
 @media (max-width:360px){.sl-sobre-lista{grid-template-columns:max-content}}
 </style>

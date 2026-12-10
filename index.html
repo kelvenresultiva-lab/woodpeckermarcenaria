@@ -1139,11 +1139,13 @@ html body .sl-sobre .sl-sobre-btn:hover span{transform:rotate(45deg)}
 .sl-mod h2 span{color:#c9a063}
 .sl-mod-desc{max-width:520px;margin:22px 0 0;font-size:14px;line-height:1.7;color:#5e5e5e}
 .sl-mod-trilho-wrap{position:relative}
-.sl-mod-trilho{list-style:none;margin:0;padding:10px max(22px,calc(50vw - 640px)) 20px;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;outline:none}
+.sl-mod-trilho{list-style:none;margin:0;padding:10px max(22px,calc(50vw - 640px)) 20px;display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;outline:none}
 .sl-mod-trilho::-webkit-scrollbar{display:none}
 .sl-mod-trilho.arrastando{cursor:grabbing;scroll-snap-type:none}
-.sl-mod-card{flex:0 0 clamp(250px,22vw,300px);scroll-snap-align:center}
-.sl-mod-card:nth-child(odd){margin-top:34px}
+.sl-mod-card{flex:0 0 clamp(300px,28vw,400px);scroll-snap-align:center}
+.sl-mod-card:nth-child(even) .sl-mod-foto::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(40,28,10,.5) 0%,rgba(40,28,10,.12) 45%,rgba(40,28,10,0) 70%)}
+.sl-mod-tags,.sl-mod-ver{z-index:1}
+.sl-mod-card:nth-child(odd){margin-top:44px}
 html body .sl-mod-card a{display:block;color:inherit;text-decoration:none}
 .sl-mod-foto{position:relative;display:block;aspect-ratio:.84;border-radius:16px;overflow:hidden;background:#e9e6df}
 .sl-mod-foto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);-webkit-user-drag:none;user-select:none}
@@ -1152,7 +1154,7 @@ html body .sl-mod-card a{display:block;color:inherit;text-decoration:none}
 .sl-mod-tags em{padding:5px 11px;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(0,0,0,.18);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:#fff;font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .sl-mod-ver{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(43,36,26,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:#fff;font-size:13px;font-weight:600;opacity:0;transform:scale(.6);transition:opacity .3s,transform .3s}
 .sl-mod-card a:hover .sl-mod-ver,.sl-mod-card a:focus-visible .sl-mod-ver{opacity:1;transform:scale(1)}
-.sl-mod-tit{display:block;margin-top:20px;font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.25;color:#1f1f1f;transition:color .2s}
+.sl-mod-tit{display:block;margin-top:22px;font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.25;color:#1f1f1f;transition:color .2s}
 .sl-mod-card a:hover .sl-mod-tit{color:#b8860b}
 .sl-mod-sub{display:block;margin-top:10px;font-size:13px;line-height:1.6;color:#6b6b6b}
 html body .sl-mod-nav{position:absolute;top:calc(50% - 60px);z-index:2;width:48px;height:48px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid rgba(0,0,0,.08);border-radius:50%;background:#fff;color:#2b2b2b;box-shadow:0 10px 24px rgba(0,0,0,.1);cursor:pointer;transition:background .2s,color .2s}
@@ -1168,7 +1170,7 @@ html body .sl-mod-nav:hover,html body .sl-mod-nav:focus{background:#e0a526;color
   .sl-mod h2{font-size:clamp(26px,7.6vw,32px)}
   .sl-mod-desc{margin:16px auto 0}
   .sl-mod-trilho{gap:14px;padding:6px 20px 16px}
-  .sl-mod-card{flex-basis:72vw}
+  .sl-mod-card{flex-basis:82vw}
   .sl-mod-card:nth-child(odd){margin-top:22px}
   .sl-mod-nav{display:none!important}
   .sl-mod-ver{opacity:1;transform:scale(1);width:58px;height:58px;margin:-29px 0 0 -29px;font-size:12px}
@@ -1177,7 +1179,7 @@ html body .sl-mod-nav:hover,html body .sl-mod-nav:focus{background:#e0a526;color
 <script id="sl-mod-js">
 (function(){
   var t=document.querySelector('.sl-mod-trilho');if(!t)return;
-  function passo(){var c=t.querySelector('.sl-mod-card');return c?c.getBoundingClientRect().width+22:300;}
+  function passo(){var c=t.querySelector('.sl-mod-card');return c?c.getBoundingClientRect().width+26:340;}
   document.querySelector('.sl-mod-ant').addEventListener('click',function(){t.scrollBy({left:-passo(),behavior:'smooth'});});
   document.querySelector('.sl-mod-prox').addEventListener('click',function(){t.scrollBy({left:passo(),behavior:'smooth'});});
   // começa com um card cortado na esquerda, como na referência

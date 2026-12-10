@@ -795,7 +795,7 @@ body{padding-top:84px!important}
 .sl-quem-selo i{width:5px;height:5px;border-radius:50%;background:#d0a03a}
 .sl-quem h2{margin:0;font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,52px);line-height:1.12;letter-spacing:-.03em;color:#1f1f1f;text-transform:none}
 .sl-quem h2 span{color:#c9a063}
-.sl-quem-desc{max-width:470px;margin:24px 0 0;font-size:14.5px;line-height:1.7;color:#5e5e5e}
+.sl-quem-desc{max-width:470px;margin:24px 0 0;font-size:14.5px;line-height:1.7;font-weight:500;color:#fff}
 .sl-quem-grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .sl-quem-card{display:flex;flex-direction:column;padding:32px 30px 34px;border-radius:20px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.04);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .sl-quem-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(120,90,40,.12)}
@@ -837,27 +837,28 @@ body{padding-top:84px!important}
   </div>
 </section>
 <style id="sl-sobre-css">
-.sl-sobre{position:relative;overflow:hidden;isolation:isolate;background:#faf6ee;padding:100px 22px;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#1f1f1f}
-.sl-sobre-fundo{position:absolute;inset:-40px;z-index:-2;background:url("img/ig/painel-tv-led.jpg") 50% 50%/cover no-repeat;filter:blur(2px) saturate(.85);opacity:1}
-.sl-sobre-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,246,238,.9) 0%,rgba(250,246,238,.8) 40%,rgba(250,246,238,.62) 100%)}
-.sl-sobre-marca{position:absolute;left:auto;right:-.02em;bottom:-.16em;z-index:3;margin:0;font-weight:800;font-size:clamp(90px,15vw,230px);line-height:1;letter-spacing:-.04em;color:rgba(255,255,255,.38);-webkit-text-stroke:1px rgba(184,134,11,.22);white-space:nowrap;pointer-events:none;user-select:none}
+.sl-sobre{position:relative;overflow:hidden;isolation:isolate;background:#e0a526;padding:100px 22px;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#fff}
+.sl-sobre-fundo{position:absolute;inset:-40px;z-index:-2;background:url("img/ig/painel-tv-led.jpg") 50% 50%/cover no-repeat;filter:blur(2px) grayscale(.2);opacity:1}
+.sl-sobre-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(226,166,38,.95) 0%,rgba(222,160,32,.88) 45%,rgba(214,152,28,.78) 100%)}
+.sl-sobre-marca{position:absolute;left:auto;right:-.02em;bottom:-.16em;z-index:3;margin:0;font-weight:800;font-size:clamp(90px,15vw,230px);line-height:1;letter-spacing:-.04em;color:rgba(255,255,255,.3);-webkit-text-stroke:1px rgba(255,255,255,.35);white-space:nowrap;pointer-events:none;user-select:none}
 .sl-sobre-in{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:60px;align-items:center}
 .sl-sobre-txt{position:relative;z-index:2}
 .sl-sobre-selo{display:inline-flex;align-items:center;gap:9px;margin:0 0 22px;padding:8px 16px;border:1px solid rgba(0,0,0,.09);background:#fff;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2b2b2b}
 .sl-sobre-selo i{width:5px;height:5px;border-radius:50%;background:#e0a526}
-.sl-sobre h2{margin:0;font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-weight:800;font-size:clamp(30px,3.4vw,48px);line-height:1.14;letter-spacing:-.03em;color:#1f1f1f;text-transform:none}
-.sl-sobre h2 span{color:#c9a063}
+.sl-sobre-selo{border-color:transparent!important;box-shadow:0 6px 18px rgba(120,80,0,.15)}
+.sl-sobre h2{margin:0;font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-weight:800;font-size:clamp(30px,3.4vw,48px);line-height:1.14;letter-spacing:-.03em;color:#fff;text-transform:none}
+.sl-sobre h2 span{color:#3b2a06}
 .sl-sobre-lista{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,max-content);gap:10px 40px}
-.sl-sobre-lista li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#2b2b2b}
-.sl-sobre-lista svg{width:15px;height:15px;color:#c9a063;flex:0 0 auto}
+.sl-sobre-lista li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#fff}
+.sl-sobre-lista svg{width:15px;height:15px;color:#3b2a06;flex:0 0 auto}
 .sl-sobre-desc{max-width:440px;margin:28px 0 0;font-size:14px;line-height:1.7;color:#5e5e5e}
-html body .sl-sobre .sl-sobre-btn{display:inline-flex;align-items:center;gap:14px;margin-top:36px;padding:8px 8px 8px 24px;border:1.5px solid rgba(43,43,43,.55);border-radius:999px;color:#2b2b2b;font-size:14px;font-weight:600;text-decoration:none;transition:background .25s,color .25s}
-html body .sl-sobre .sl-sobre-btn span{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#d9ad63;color:#fff;transition:transform .25s}
+html body .sl-sobre .sl-sobre-btn{display:inline-flex;align-items:center;gap:14px;margin-top:36px;padding:8px 8px 8px 24px;border:1.5px solid rgba(255,255,255,.85);border-radius:999px;color:#fff;font-size:14px;font-weight:600;text-decoration:none;transition:background .25s,color .25s}
+html body .sl-sobre .sl-sobre-btn span{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#fff;color:#c48d12;transition:transform .25s}
 html body .sl-sobre .sl-sobre-btn span svg{width:17px;height:17px}
-html body .sl-sobre .sl-sobre-btn:hover{background:#2b2b2b;color:#fff}
+html body .sl-sobre .sl-sobre-btn:hover{background:#fff;color:#2b2b2b}
 html body .sl-sobre .sl-sobre-btn:hover span{transform:rotate(45deg)}
 .sl-sobre-foto{position:relative;margin:0}
-.sl-sobre-foto img{display:block;width:100%;aspect-ratio:1.03;object-fit:cover;border-radius:22px;box-shadow:0 30px 70px rgba(120,90,40,.2)}
+.sl-sobre-foto img{display:block;width:100%;aspect-ratio:1.03;object-fit:cover;border-radius:22px;box-shadow:0 30px 70px rgba(90,60,0,.3)}
 @media (max-width:1023px){.sl-sobre-in{grid-template-columns:1fr;gap:44px}.sl-sobre-foto img{aspect-ratio:1.5}}
 @media (max-width:767px){
   .sl-sobre{padding:70px 20px 80px}

@@ -1357,13 +1357,13 @@ html body .sl-blog .sl-blog-fechar:hover,html body .sl-blog .sl-blog-fechar:focu
   <div class="sl-gal-linha sl-gal-l1">
       <figure class="sl-gal-item" style="--w:20;--a:13"><img src="img/ig/nichos-adega.jpg" alt="Nichos planejados em madeira" loading="lazy"></figure>
       <figure class="sl-gal-item" style="--w:19.6;--a:10.5"><img src="img/ig/guarda-roupa-verde.jpg" alt="Guarda-roupa planejado" loading="lazy"></figure>
-      <figure class="sl-gal-item" style="--w:35;--a:18.5"><img src="img/ig/sala-jantar.jpg" alt="Sala de jantar planejada" loading="lazy"></figure>
-      <figure class="sl-gal-item" style="--w:24.8;--a:14.3"><img src="img/ig/cozinha-branca.jpg" alt="Cozinha planejada branca" loading="lazy"></figure>
+      <figure class="sl-gal-item sl-gal-larga" style="--w:35;--a:18.5"><img src="img/ig/sala-jantar.jpg" alt="Sala de jantar planejada" loading="lazy"></figure>
+      <figure class="sl-gal-item sl-gal-larga" style="--w:24.8;--a:14.3"><img src="img/ig/cozinha-branca.jpg" alt="Cozinha planejada branca" loading="lazy"></figure>
       <figure class="sl-gal-item" style="--w:20;--a:12"><img src="img/ig/penteadeira-curva.jpg" alt="Bancada planejada com cantos arredondados" loading="lazy"></figure>
   </div>
   <div class="sl-gal-linha sl-gal-l2">
       <figure class="sl-gal-item" style="--w:24.8;--a:14.7"><img src="img/ig/painel-tv-led.jpg" alt="Painel de TV planejado" loading="lazy"></figure>
-      <figure class="sl-gal-item" style="--w:35;--a:18.5"><img src="img/ig/cozinha-provencal.jpg" alt="Cozinha planejada provençal" loading="lazy"></figure>
+      <figure class="sl-gal-item sl-gal-larga" style="--w:35;--a:18.5"><img src="img/ig/cozinha-provencal.jpg" alt="Cozinha planejada provençal" loading="lazy"></figure>
       <figure class="sl-gal-item" style="--w:20;--a:10.5"><img src="img/ig/armario-janela-led.jpg" alt="Móvel planejado com LED" loading="lazy"></figure>
       <figure class="sl-gal-item" style="--w:24.8;--a:13.7"><img src="img/ig/guarda-roupa-branco.jpg" alt="Guarda-roupa planejado branco" loading="lazy"></figure>
   </div>
@@ -1380,6 +1380,10 @@ html body .sl-blog .sl-blog-fechar:hover,html body .sl-blog .sl-blog-fechar:focu
 @media (max-width:767px){
   .sl-gal{--u:1.55vw;padding:calc(var(--u)*15) 0 calc(var(--u)*10)}
   .sl-gal-palavra{font-size:calc(var(--u)*20)}
+  .sl-gal{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-left:5vw;padding-right:5vw}
+  .sl-gal-linha{display:contents}
+  .sl-gal-item{width:auto;height:auto;aspect-ratio:4/5;border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+  .sl-gal-item.sl-gal-larga{grid-column:span 2;aspect-ratio:16/10}
 }
 html body .sl-rod-aba{fill:#f6f5f2}
 </style>

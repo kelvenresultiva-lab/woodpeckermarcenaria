@@ -1514,6 +1514,38 @@ body{padding-top:84px!important}
 				</div>
 		
 		
+<section class="sl-gal" id="galeria" aria-labelledby="sl-gal-titulo">
+  <h2 id="sl-gal-titulo" class="sl-sr">Galeria de projetos</h2>
+  <p class="sl-gal-palavra" aria-hidden="true">galeria</p>
+  <div class="sl-gal-linha sl-gal-l1">
+      <figure class="sl-gal-item" style="--w:20;--a:13"><img src="img/amb-showroom.webp" alt="Showroom com móveis planejados" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:19.6;--a:10.5"><img src="img/dq-mdf-cores-lisas.webp" alt="Guarda-roupa planejado" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:35;--a:18.5"><img src="img/hero-sala-jantar.webp" alt="Sala de jantar planejada" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:24.8;--a:14.3"><img src="img/dq-mdf-amadeirado.webp" alt="Cozinha planejada em tom amadeirado" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:20;--a:12"><img src="img/amb-cama.webp" alt="Quarto com móveis planejados" loading="lazy"></figure>
+  </div>
+  <div class="sl-gal-linha sl-gal-l2">
+      <figure class="sl-gal-item" style="--w:24.8;--a:14.7"><img src="img/dq-paineis-tv.webp" alt="Painel de TV planejado" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:35;--a:18.5"><img src="img/hero-cozinha-desktop.webp" alt="Cozinha planejada com ilha" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:20;--a:10.5"><img src="img/dq-home-office.webp" alt="Home office planejado" loading="lazy"></figure>
+      <figure class="sl-gal-item" style="--w:24.8;--a:13.7"><img src="img/amb-sofa.webp" alt="Sala de estar" loading="lazy"></figure>
+  </div>
+</section>
+<style id="sl-gal-css">
+.sl-gal{--u:min(1vw,16px);position:relative;overflow:hidden;background:#f6f5f2;padding:calc(var(--u)*11) 0 calc(var(--u)*9)}
+.sl-gal-palavra{position:absolute;left:50%;top:calc(var(--u)*1.5);transform:translateX(-50%);margin:0;font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-weight:800;font-size:calc(var(--u)*21);line-height:1;letter-spacing:-.03em;color:rgba(0,0,0,.055);white-space:nowrap;pointer-events:none;user-select:none}
+.sl-gal-linha{position:relative;display:flex;justify-content:center;gap:calc(var(--u)*2)}
+.sl-gal-l1{align-items:flex-end}
+.sl-gal-l2{align-items:flex-start;margin-top:calc(var(--u)*2)}
+.sl-gal-item{flex:0 0 auto;width:calc(var(--u)*var(--w));height:calc(var(--u)*var(--a));margin:0;border-radius:calc(var(--u)*1.3);overflow:hidden;background:#e9e6df;box-shadow:0 calc(var(--u)*.8) calc(var(--u)*2.4) rgba(0,0,0,.08)}
+.sl-gal-item img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sl-gal-item:hover img{transform:scale(1.06)}
+@media (max-width:767px){
+  .sl-gal{--u:1.55vw;padding:calc(var(--u)*13) 0 calc(var(--u)*10)}
+  .sl-gal-palavra{font-size:calc(var(--u)*20)}
+}
+html body .sl-rod-aba{fill:#f6f5f2}
+</style>
 <footer class="sl-rod" aria-label="Rodapé" id="rodape">
   <svg class="sl-rod-aba" viewBox="0 0 220 46" preserveAspectRatio="none" aria-hidden="true"><path d="M-2 -2H0C52 0 64 4 80 22C94 38 100 44 110 44C120 44 126 38 140 22C156 4 168 0 220 0H222V-2Z"></path><path d="M0 0C52 0 64 4 80 22C94 38 100 44 110 44C120 44 126 38 140 22C156 4 168 0 220 0Z"></path></svg>
   <a class="sl-db-rolar sl-rod-rolar" href="#rodape" aria-label="Ir para o rodapé"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>

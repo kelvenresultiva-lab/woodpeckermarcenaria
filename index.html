@@ -776,7 +776,7 @@ html body .sl-hero-arte .sl-arte-btn:focus-visible{outline:3px solid #f2c14e;out
       <span class="sl-quem-linhas" aria-hidden="true"></span>
       <p class="sl-quem-selo"><i></i>Quem somos</p>
       <div>
-        <h2 id="sl-quem-tit">Descubra A <span>Arte Dos Móveis</span><br><span>Planejados</span> Woodpecker</h2>
+        <h2 id="sl-quem-tit">Descubra A <span>Arte Dos<br class="sl-qbr-m"> Móveis</span><br class="sl-qbr-d"> <span>Planejados</span><br class="sl-qbr-m"> Woodpecker</h2>
         <p class="sl-quem-desc">Transformamos ideias em ambientes reais. Do projeto à instalação, criamos móveis sob medida com acabamento impecável e compromisso com o prazo, em Contagem e região.</p>
       </div>
     </div>
@@ -789,6 +789,7 @@ html body .sl-hero-arte .sl-arte-btn:focus-visible{outline:3px solid #f2c14e;out
   </div>
 </section>
 <style id="sl-quem-css">
+.sl-qbr-m{display:none}@media (max-width:767px){.sl-qbr-m{display:inline}.sl-qbr-d{display:none}}
 html body .sl-quem .sl-quem-desc{color:#2b2b2b!important}
 .sl-quem{position:relative;overflow:hidden;background:#f6f5f2;padding:90px 22px 96px;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#1f1f1f}
 .sl-quem-croqui{position:absolute;left:-30px;bottom:-10px;width:min(560px,44vw);height:auto;color:#1f1f1f;opacity:.06;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}
@@ -815,7 +816,7 @@ html body .sl-quem .sl-quem-desc{color:#2b2b2b!important}
   .sl-quem-topo{grid-template-columns:1fr;gap:18px;padding-top:0;margin-bottom:34px;text-align:center;justify-items:center}
   .sl-quem-linhas{display:none}
   .sl-quem-selo{justify-self:center}
-  .sl-quem h2{font-size:clamp(26px,7.6vw,32px)}
+  .sl-quem h2{font-size:min(29px,7.7vw);line-height:1.14}
   .sl-quem-desc{margin:16px auto 0}
   .sl-quem-grade{grid-template-columns:1fr;gap:16px}
   .sl-quem-card{padding:26px 24px 28px}

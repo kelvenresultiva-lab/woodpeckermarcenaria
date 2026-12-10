@@ -1202,6 +1202,29 @@ html body .sl-mod-nav:hover,html body .sl-mod-nav:focus{background:#e0a526;color
 .sl-plan img{display:block;width:min(1500px,100%);height:auto;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 3%,#000 97%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 3%,#000 97%,transparent 100%)}
 @media (max-width:767px){.sl-plan{padding:10px 0 24px}.sl-plan img{width:100%;height:44vw;max-width:none;margin:0;object-fit:fill;-webkit-mask-image:none;mask-image:none}}
 </style>
+<section class="sl-sonho" id="seu-ambiente" aria-label="Realize o ambiente dos seus sonhos">
+  <div class="sl-sonho-fundo" role="img" aria-label="Sala de jantar com móveis planejados e iluminação em LED, projeto Woodpecker"></div>
+  <div class="sl-sonho-conteudo">
+    <h2 class="sl-sonho-tit">Realize O Ambiente<br>Dos Seus Sonhos!</h2>
+    <p class="sl-sonho-txt">Você participa de cada etapa: compartilha suas ideias, preferências e opiniões, e nós transformamos tudo em móveis planejados sob medida.</p>
+  </div>
+</section>
+<style id="sl-sonho-css">
+.sl-sonho{position:relative;overflow:hidden;min-height:clamp(520px,46vw,680px);display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.sl-sonho-fundo{position:absolute;inset:0;z-index:-2;background:#2b2620 url("img/ig/sala-jantar.jpg") center 55%/cover no-repeat;transform:scale(1.04);transition:transform 1.6s ease}
+.sl-sonho:hover .sl-sonho-fundo{transform:scale(1.07)}
+.sl-sonho::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(20,16,10,.72) 0%,rgba(20,16,10,.38) 45%,rgba(20,16,10,.3) 100%)}
+.sl-sonho-conteudo{width:min(1180px,90%);margin:0 auto;padding:0 0 64px;display:flex;align-items:flex-end;gap:48px}
+html body .sl-sonho .sl-sonho-tit{margin:0;color:#fff!important;font-size:clamp(44px,5.6vw,84px);line-height:1.02;font-weight:700;letter-spacing:-.02em;text-shadow:0 4px 30px rgba(0,0,0,.25)}
+html body .sl-sonho .sl-sonho-txt{margin:0 0 10px;max-width:330px;color:rgba(255,255,255,.92)!important;font-size:15px;line-height:1.6}
+@media (max-width:767px){
+.sl-sonho{min-height:560px}
+.sl-sonho-conteudo{flex-direction:column;align-items:flex-start;gap:16px;padding-bottom:44px}
+html body .sl-sonho .sl-sonho-tit{font-size:40px}
+html body .sl-sonho .sl-sonho-txt{max-width:none;font-size:14.5px}
+}
+@media (prefers-reduced-motion:reduce){.sl-sonho-fundo{transition:none}}
+</style>
 <section class="sl-blog" id="blog" aria-labelledby="sl-blog-tit">
   <svg class="sl-blog-croqui" viewBox="0 0 600 300" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4">
 <path d="M20 40H580M20 40V280M580 40V280M20 280H580"/><path d="M40 60H330V140H40Z M112 60V140 M185 60V140 M257 60V140"/><path d="M360 60H560V280H360Z M460 60V280 M360 170H560"/>
